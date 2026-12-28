@@ -1,0 +1,8 @@
+site_name: Precision Planetary Gearbox Sizing & CAD Interchangeability Handbook
+site_description: Open engineering reference for servo planetary reducer sizing, cantilever radial load and helical axial thrust derating, thermal limits, and 10-point 2D PDF / 3D STEP interchangeability verification (CC BY 4.0).
+theme: readthedocs
+nav:
+  - Home & Sizing Equations: index.md
+  - Overhung Load & Thermal Derating: overhung-load-thermal.md
+  - 10-Point 2D/3D CAD Interchangeability: cad-interchangeability.md
+  - References & Open Tools: references.md
